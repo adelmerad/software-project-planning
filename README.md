@@ -45,6 +45,18 @@ Red tasks are on the critical path, blue tasks have slack, and grey arrows show 
 - **Critical path:** Design → Tools setup and Feasibility study → Deployment → Quality control → Delivery.
 - **Project planning** is not on the critical path: it has 260 days of slack, because it runs alongside the design phase.
 
+## 🔍 Schedule Review
+
+I recomputed the critical path with a short Python script ([`analysis/critical_path.py`](analysis/critical_path.py), forward and backward pass on an [MPXJ](https://www.mpxj.org) export of the `.mpp`). All 25 tasks and milestones match Microsoft Project: 380 days, same slack, same critical tasks. The review still found three problems in the plan itself:
+
+| Problem | Effect | Fix |
+|---------|--------|-----|
+| The milestone "Planning d'exécution final livré" is linked only to the end of the project | The planning phase shows 260 days of slack: the schedule could be delivered after the work it schedules | Link it to task 3.1. Slack drops to 120 days, the project still lasts 380 days |
+| The engineering office (2 people, 200%) is needed at 300% while tasks 2.3 and 2.4 run in parallel (80 days) | The dates assume a third person who does not exist | Do 2.4 after 2.3 (460 days), or add a third person for those 80 days (no delay) |
+| The calendar has the fixed holidays but not the religious ones (Eid al-Fitr, Eid al-Adha, Awal Muharram, Achoura, Mawlid) | About 10 of them fall on working days | The end moves from 22 June 2028 to 9 July 2028 (estimated dates), or 29 October 2028 with levelling |
+
+The `.mpp` file is still the version submitted for the course. The full write-up is in the article [260 days of slack is a bug](https://adelmerad.github.io/blog-project-planning.html).
+
 ## 🚀 How to Open
 
 Open `projet-logiciel-version-zero.mpp` with **Microsoft Project**. Without it, you can view the file with free viewers such as ProjectLibre.
