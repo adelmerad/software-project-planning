@@ -24,7 +24,7 @@ Projet du module de **Gestion de projet** (Master Génie Logiciel, USTHB). Le pl
 <td align="center"><b>283</b><br>jours ouvrés</td>
 <td align="center"><b>3 janv. 2027</b><br>→ <b>7 févr. 2028</b></td>
 <td align="center"><b>6 651 800 DA</b><br>coût total</td>
-<td align="center"><b>663</b><br>jours-homme</td>
+<td align="center"><b>703</b><br>jours-homme</td>
 <td align="center"><b>6 · 15 · 25 · 5</b><br>phases · sous-phases · tâches · jalons</td>
 <td align="center"><b>7</b><br>équipes</td>
 </tr>
@@ -188,7 +188,7 @@ flowchart LR
 | Équipe infrastructure | 200 % | 1 000 DA/h | 1 500 DA/h | 5 000 DA | Début | 40 j-h | 335 000 DA |
 | Développeurs | 300 % | 1 100 DA/h | 1 650 DA/h | — | Proportionnelle | 55 j-h | 484 000 DA |
 | Équipe qualité | 200 % | 1 000 DA/h | 1 500 DA/h | — | Proportionnelle | 57 j-h | 456 000 DA |
-| **Total** | | | | | | **663 j-h** | **6 651 800 DA** |
+| **Total** | | | | | | **703 j-h** | **6 651 800 DA** |
 
 - **Taux heures sup.** : taux standard + 50 %, la majoration minimale du code du travail algérien.
 - **Coût/utilisation** : 5 000 DA de frais de déplacement à chaque intervention de l'équipe infrastructure, comptés au **début** de l'affectation.
