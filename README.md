@@ -7,7 +7,7 @@ Planning d'un projet logiciel (« version zéro ») réalisé dans Microsoft Pro
 - [x] Calendrier algérien (dimanche–jeudi, jours fériés)
 - [x] Structure de découpage du projet (WBS) : 6 phases, 3 niveaux, 5 jalons
 - [x] Durées et jalons
-- [ ] Dépendances et chemin critique
+- [x] Dépendances et chemin critique (FD, DD, FF, DF)
 - [ ] Ressources
 
 ## Ancienne version
