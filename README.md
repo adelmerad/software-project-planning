@@ -237,7 +237,3 @@ python scripts/charts.py docs/plan.json docs
 
 - **Microsoft Project** 2016 ou plus récent : ouvrir `planning-projet-logiciel.mpp`.
 - **Sans licence** : [ProjectLibre](https://www.projectlibre.com) (gratuit) lit les fichiers `.mpp`.
-
-## 📜 Ancienne version
-
-La première version de ce planning (380 jours, avec une revue du chemin critique faite en Python) est conservée dans la branche [`v1`](https://github.com/adelmerad/software-project-planning/tree/v1).
