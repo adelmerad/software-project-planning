@@ -8,7 +8,7 @@ Planning d'un projet logiciel (« version zéro ») réalisé dans Microsoft Pro
 - [x] Structure de découpage du projet (WBS) : 6 phases, 3 niveaux, 5 jalons
 - [x] Durées et jalons
 - [x] Dépendances et chemin critique (FD, DD, FF, DF)
-- [ ] Ressources
+- [x] Ressources et coûts (surcharge volontaire de l'équipe de conception, à corriger en présentation)
 
 ## Ancienne version
 
