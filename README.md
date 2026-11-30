@@ -238,16 +238,6 @@ python scripts/charts.py docs/plan.json docs
 - **Microsoft Project** 2016 ou plus récent : ouvrir `planning-projet-logiciel.mpp`.
 - **Sans licence** : [ProjectLibre](https://www.projectlibre.com) (gratuit) lit les fichiers `.mpp`.
 
-## ✅ Avancement
-
-- [x] Calendrier algérien (dimanche → jeudi, jours fériés)
-- [x] Structure de découpage (WBS) : 6 phases, 3 niveaux, 5 jalons
-- [x] Durées et jalons
-- [x] Dépendances (FD, DD, FF, DF) et chemin critique
-- [x] Ressources et coûts, avec une surcharge volontaire
-- [ ] Planification initiale (baseline)
-- [ ] Résolution de la surcharge (présentation)
-
 ## 📜 Ancienne version
 
 La première version de ce planning (380 jours, avec une revue du chemin critique faite en Python) est conservée dans la branche [`v1`](https://github.com/adelmerad/software-project-planning/tree/v1).
